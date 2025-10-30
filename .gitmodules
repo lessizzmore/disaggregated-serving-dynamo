@@ -1,0 +1,3 @@
+[submodule "cluster-toolkit-dynamo"]
+	path = cluster-toolkit-dynamo
+	url = https://github.com/GoogleCloudPlatform/cluster-toolkit
